@@ -7,7 +7,6 @@ Es una aplicación de terminal (basicamente un CLI) que le pasas un archivo en a
 - Tener cargo para compilar el programa
 
 ## Uso
-No seas boludo, no ejecutes el .exe porque asi no funciona.
 - Cloná el repo
 - Hacé un
 ```
